@@ -20,6 +20,8 @@ class CategorieResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
+    protected static ?string $navigationLabel = 'Categorie';
+
     public static function form(Schema $schema): Schema
     {
         return CategorieForm::configure($schema);

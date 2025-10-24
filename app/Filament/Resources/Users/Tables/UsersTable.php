@@ -14,6 +14,10 @@ class UsersTable
     {
         return $table
             ->columns([
+                TextColumn::make('no')
+                    ->label('No')
+                    ->rowIndex()
+                    ->alignCenter(),
                 TextColumn::make('name')
                     ->searchable(),
                 TextColumn::make('email')

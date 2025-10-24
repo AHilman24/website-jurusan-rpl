@@ -18,7 +18,9 @@ class PartnershipResource extends Resource
 {
     protected static ?string $model = Partnership::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon = 'heroicon-o-user-group';
+
+    protected static ?string $navigationLabel = 'Partnership';
 
     public static function form(Schema $schema): Schema
     {

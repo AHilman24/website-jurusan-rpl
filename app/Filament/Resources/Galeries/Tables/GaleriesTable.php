@@ -15,6 +15,10 @@ class GaleriesTable
     {
         return $table
             ->columns([
+                TextColumn::make('no')
+                    ->label('No')
+                    ->rowIndex()
+                    ->alignCenter(),
                 TextColumn::make('title')
                     ->searchable(),
                 ImageColumn::make('image'),

@@ -15,6 +15,10 @@ class ProjectsTable
     {
         return $table
             ->columns([
+                TextColumn::make('no')
+                    ->label('No')
+                    ->rowIndex()
+                    ->alignCenter(),
                 TextColumn::make('title')
                     ->searchable(),
                 ImageColumn::make('thumbnail'),

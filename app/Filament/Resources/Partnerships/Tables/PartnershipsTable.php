@@ -15,6 +15,10 @@ class PartnershipsTable
     {
         return $table
             ->columns([
+                TextColumn::make('no')
+                    ->label('No')
+                    ->rowIndex()
+                    ->alignCenter(),
                 TextColumn::make('name')
                     ->searchable(),
                 ImageColumn::make('logo'),

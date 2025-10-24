@@ -18,7 +18,9 @@ class GalerieResource extends Resource
 {
     protected static ?string $model = Galerie::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon = 'heroicon-o-photo';
+
+    protected static ?string $navigationLabel = 'Gallerie';
 
     public static function form(Schema $schema): Schema
     {
